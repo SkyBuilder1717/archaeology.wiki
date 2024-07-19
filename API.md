@@ -1,8 +1,7 @@
 # Register Tool
 _archaeology.register_tool()_ registers new tool to clear special sussy node.
 Adds an tool in game to brush/clear node to get archaeology item, here is the function to register:
-```
-lua
+```lua
 archaeology.register_tool("mymod:example", {
     description = "My Tool", -- In-game name of tool
     texture = {"mymod_tool.png"}, -- Texture of tool
@@ -17,8 +16,7 @@ archaeology.register_tool("mymod:example", {
 # Register Sus node
 Function, that register new node with archaeology support.
 Must to be looks like:
-```
-lua
+```lua
 archaeology.register_sus("mymod:sus_node", {
     description = "Node", -- In-game name of node, but, mod will add to name prefix "Suspicious", and it will be looks like: "Suspicious Node"
     groups = {crumbly = 3, falling_node = 1}, -- Groups of node
