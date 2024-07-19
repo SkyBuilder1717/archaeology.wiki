@@ -22,7 +22,7 @@ archaeology.register_sus("mymod:sus_node", { -- Name of sussy node
     groups = {crumbly = 3, falling_node = 1}, -- Groups of node
     sound = default.node_sound_sand_defaults(), -- Sound of node
 
-    archaeology_tool = "mymod:tool", -- Name of archaeology tool, that can brush/clear node to get _ancient_ item
+    archaeology_tool = "mymod:tool", -- Name of archaeology tool, that can brush/clear node to get ancient item
     archaeology_texture = "default_sand", -- Texture of particles, (without ".PNG") which appears when player uses special tool from "archaeology_tool" parameter
 })
 ```
