@@ -23,7 +23,7 @@ archaeology.register_sus("mymod:sus_node", { -- Name of sussy node
     sound = default.node_sound_sand_defaults(), -- Sound of node
 
     archaeology_tool = "mymod:tool", -- Name of archaeology tool, that can brush/clear node to get ancient item
-    archaeology_texture = "default_sand", -- Texture of particles, (without ".PNG") which appears when player uses special tool from "archaeology_tool" parameter
+    archaeology_texture = "default_sand", -- Texture of node & particles, (without ".PNG") which appears when player uses special tool from "archaeology_tool" parameter
 })
 ```
 Registers new node that can be brushed/cleared by some archaeology tool!
