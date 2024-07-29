@@ -4,7 +4,7 @@ Adds an tool in game to brush/clear node to get archaeology item, here is the fu
 ```lua
 archaeology.register_tool("mymod:example", { -- Name of our tool
     description = "My Tool", -- In-game name of tool
-    texture = {"mymod_tool.png"}, -- Texture of tool
+    texture = "mymod_tool.png", -- Texture of tool
     groups = {tool = 1}, -- Groups of tool (Default is: {tool = 1})
     tool_sound = "mymod_tool_snd", -- Sound, when player uses tool to clear/brush something (Default string is: "archaeology_brush")
     wear_per_use = 500, -- Wear, that adds when player uses tool (Default value: 180)
