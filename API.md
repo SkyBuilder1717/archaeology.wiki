@@ -32,8 +32,8 @@ Function `archaeology.register_loot()` is for Suspicious nodes loot, which is gi
 It works like that:
 ```lua
 archaeology.register_loot({
-    name="mymod:artefact", -- Your item which will drop (it also can be node or other type of items)
-    chance=67, -- Chance in percentages: Will node drop item, or node
+    name = "mymod:artefact", -- Your item which will drop (it also can be node or other type of items)
+    chance = 67, -- Chance in percentages: Will node drop item, or node
 })
 ```
 And when Suspicious node will be brushed/cleared by special tool, it will drop one of registered loot in archaeology mod!
