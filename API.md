@@ -6,7 +6,7 @@ archaeology.register_tool("mymod:example", { -- Name of our tool
     description = "My Tool", -- In-game name of tool
     texture = "mymod_tool.png", -- Texture of tool
     groups = {tool = 1}, -- Groups of tool (Default is: {tool = 1})
-    tool_sound = "mymod_tool_snd", -- Sound, when player uses tool to clear/brush something (Default string is: "archaeology_brush")
+    tool_sound = "mymod_tool_brushing", -- Sound, when player uses tool to clear/brush something (Default string is: "archaeology_brush")
     wear_per_use = 500, -- Wear, that adds when player uses tool (Default value: 180)
 
     per_use = 2, -- Adds to node meta, when player uses tool (Default: 1)
@@ -18,7 +18,7 @@ Function, that register new node with archaeology support.
 Must to be looks like:
 ```lua
 archaeology.register_sus("mymod:sus_node", { -- Name of sussy node
-    description = "Node", -- In-game name of node, but, mod will add to name prefix "Suspicious", and it will be looks like: "Suspicious Node"
+    description = "Node", -- In-game name of node, but mod will add to name prefix "Suspicious", and it will be looks like: "Suspicious Node" on example
     groups = {crumbly = 3, falling_node = 1}, -- Groups of node (Default is: {falling_node = 1})
     sound = default.node_sound_sand_defaults(), -- Sound of node
 
